@@ -1,0 +1,142 @@
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: #0d0f16;
+  color: #eaeaf0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  -webkit-tap-highlight-color: transparent;
+  user-select: none;
+}
+
+#game-wrap {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+#title {
+  margin: 0 0 12px 0;
+  font-size: 1.6rem;
+  letter-spacing: 0.05em;
+  color: #fdfdfe;
+  text-shadow: 0 0 12px rgba(120, 140, 255, 0.5);
+}
+
+#stage {
+  position: relative;
+  width: min(90vw, 420px);
+  height: min(90vw, 420px);
+}
+
+#game-canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 18px;
+  background: #14161f;
+  box-shadow: 0 0 0 2px #262a3a, 0 10px 30px rgba(0, 0, 0, 0.5);
+  touch-action: none;
+}
+
+#score-display {
+  position: absolute;
+  top: -44px;
+  left: 0;
+  right: 0;
+  text-align: center;
+  font-size: 0.85rem;
+  color: #b7bcd6;
+  letter-spacing: 0.03em;
+}
+
+#start-btn {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  padding: 16px 32px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #0d0f16;
+  background: linear-gradient(135deg, #7dd3fc, #a78bfa);
+  border: none;
+  border-radius: 999px;
+  cursor: pointer;
+  box-shadow: 0 8px 24px rgba(124, 130, 255, 0.4);
+}
+
+#start-btn:active {
+  transform: translate(-50%, -50%) scale(0.96);
+}
+
+#game-over-screen {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: rgba(10, 11, 18, 0.88);
+  border-radius: 18px;
+  text-align: center;
+}
+
+#game-over-screen.hidden {
+  display: none;
+}
+
+#game-over-title {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+#final-score {
+  margin: 0;
+  font-size: 1.1rem;
+  color: #cfd3ec;
+}
+
+#restart-btn {
+  margin-top: 8px;
+  padding: 12px 28px;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #0d0f16;
+  background: linear-gradient(135deg, #86efac, #7dd3fc);
+  border: none;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+#restart-btn:active {
+  transform: scale(0.96);
+}
+
+#hint {
+  margin-top: 16px;
+  max-width: 360px;
+  text-align: center;
+  font-size: 0.85rem;
+  color: #7d8199;
+}
+
+@media (max-width: 480px) {
+  #title {
+    font-size: 1.3rem;
+  }
+  #hint {
+    font-size: 0.78rem;
+  }
+}

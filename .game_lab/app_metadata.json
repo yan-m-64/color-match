@@ -1,0 +1,26 @@
+{
+  "asset_pack_path": "/Users/agent/claude-agents/projects/color-match/.game_lab/asset_pack.json",
+  "asset_mode": "random_sample_from_index",
+  "selected_asset_count": 16,
+  "actually_used_asset_count": 0,
+  "unused_selected_asset_count": 16,
+  "asset_ids_selected": [
+    "2d27c9d7ca1957",
+    "09ce6e2cc8d9da",
+    "f9e1866784a0b3",
+    "0aaeb10756dd38",
+    "389ed330fb33c7",
+    "92c5786cbb5d3d",
+    "da95140e5ece6a",
+    "8cab9fc626e731",
+    "63237291619f75",
+    "30055ea1d654ad",
+    "a4caf10aba0209",
+    "da451ae51766ec",
+    "75c735bdcec7cb",
+    "f5494ca81602f0",
+    "a6d0af2af44649",
+    "52a1d0b9fb1e5b"
+  ],
+  "asset_ids_used": []
+}

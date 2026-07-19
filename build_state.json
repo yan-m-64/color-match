@@ -1,0 +1,52 @@
+{
+  "app_name": "color-match",
+  "description": "Match incoming color sequences in the correct order.. Controls: Click or tap colored buttons in the correct sequence.. Win condition: Complete 10 sequences without error.. Lose condition: Make 3 wrong presses.. Include a restart button. Show score on screen. Mobile-friendly with touch controls. Playable MVP only.",
+  "complexity": "fast",
+  "updates": "minimal",
+  "template": "arcade-game",
+  "style_preset": "",
+  "style_intensity": "",
+  "variation": "",
+  "asset_mode": "",
+  "game_assets": "",
+  "kenney_assets": {},
+  "vault_notes_used": [
+    "/Users/agent/claude-obsidian/wiki/systems/telegram-agent/Obsidian Knowledge Standard.md",
+    "/Users/agent/claude-obsidian/wiki/projects/generated-apps/spike-dodge.md",
+    "/Users/agent/claude-obsidian/wiki/projects/generated-apps/gem-collector.md",
+    "/Users/agent/claude-obsidian/wiki/projects/generated-apps/dungeon-coin-run.md",
+    "/Users/agent/claude-obsidian/wiki/projects/generated-apps/assertive_spike_squad_ass.md",
+    "libraries/Creative Reference Profile.md",
+    "libraries/Style Presets.md",
+    "libraries/UI Pattern Library.md"
+  ],
+  "asset_library_references": [
+    "Asset Library Index.md"
+  ],
+  "ui_pattern_references": [
+    "UI Pattern Library.md"
+  ],
+  "publish_preference": null,
+  "status": "complete",
+  "completed_stages": [
+    "fast"
+  ],
+  "current_stage": null,
+  "files_created": [
+    "index.html",
+    "style.css",
+    "app.js",
+    "README.md"
+  ],
+  "last_error": null,
+  "stage_retry_counts": {},
+  "simplified_stages": [],
+  "current_substage": null,
+  "completed_substages": [],
+  "retry_count_by_substage": {},
+  "validation_status": "pass",
+  "browser_verification_status": "pass",
+  "quality_status": "pass",
+  "created_at": "2026-07-19T13:07:52Z",
+  "updated_at": "2026-07-19T13:09:45Z"
+}

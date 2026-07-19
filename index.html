@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Color Match</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div id="game-wrap">
+    <h1 id="title">Color Match</h1>
+    <div id="stage">
+      <canvas id="game-canvas" width="400" height="400"></canvas>
+
+      <div id="score-display">Score: 0 | Round: 0/10 | Mistakes: 0/3</div>
+
+      <button id="start-btn">Start Game</button>
+
+      <div id="game-over-screen" class="hidden">
+        <h2 id="game-over-title">Game Over</h2>
+        <p id="final-score">Score: 0</p>
+        <button id="restart-btn">Restart</button>
+      </div>
+    </div>
+    <p id="hint">Watch the sequence, then repeat it by tapping the colors in order.</p>
+  </div>
+<script src="./app.js"></script>
+</body>
+</html>
